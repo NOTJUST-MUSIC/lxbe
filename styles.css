@@ -1171,6 +1171,27 @@ a.show:hover h3 {
   transition: transform .75s cubic-bezier(.2, .7, .2, 1), filter .4s;
 }
 
+.gallery-grid.gallery-trio {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: none;
+  margin-top: 14px;
+}
+
+.gallery-trio .gallery-item {
+  aspect-ratio: 2/3;
+}
+
+@media (max-width: 850px) {
+  .gallery-grid.gallery-trio {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+}
+
+.drawer .gallery-grid.gallery-trio {
+  grid-template-rows: none;
+}
+
 .gallery-item:hover img {
   transform: scale(1.045);
   filter: brightness(1.08);
