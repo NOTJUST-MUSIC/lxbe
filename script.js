@@ -139,6 +139,7 @@ const shows=/*SHOWS-START*/[
   {"date":"2026-11-21","title":"The Players Club · Bastian Beach","city":"Barcelona, Spain","hours":"21:00 – Late","image":"assets/shows/players-club-bastian-beach-2026.jpg","ticketsBy":"One For One","tickets":"https://oneforoneapp.com/events/gDpVJg"},
   {"date":"2026-11-27","title":"The Players Club · Barcelona Pool House","city":"Barcelona, Spain","phone":true,"note":"Private members' night. Very limited guest spots: every request is reviewed and reconfirmed by phone.","image":"assets/shows/players-club-pool-house-2026.jpg","hours":"22:00 – 02:00"},
   {"date":"2026-11-28","title":"Akiro","venue":"Japanese Restaurant","city":"Barcelona, Spain"},
+  {"date":"2026-12-18","title":"TBA","city":"Barcelona, Spain"},
   {"date":"2026-12-31","title":"The Players Club · New Year's Eve · Mr Porter, Hotel Sir Victor","city":"Barcelona, Spain","hours":"23:45 – 06:00","image":"assets/shows/players-club-nye-mr-porter-2026.jpg","ticketsBy":"One For One"},
   {"date":"2027-01-08","title":"TBA · SLS Dubai","venue":"SLS","city":"Dubai, UAE"},
   {"date":"2027-01-16","title":"TBA · Four Seasons Resort","venue":"Four Seasons Resort","city":"Dubai, UAE","hours":"TBA"}
