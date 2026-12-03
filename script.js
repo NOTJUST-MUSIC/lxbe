@@ -134,15 +134,15 @@ if(location.hash)openPanel(location.hash);
 const shows=/*SHOWS-START*/[
   {"date":"2026-10-30","title":"The Players Club · Halloween Edition","city":"Barcelona, Spain","image":"assets/shows/players-club-halloween-2026.jpg","tickets":"https://oneforoneapp.com/events/yYqXqy"},
   {"date":"2026-11-14","end":"2026-11-15","title":"Soul Market BCN · Port Olímpic","city":"Barcelona, Spain","image":"assets/shows/soul-market-port-olimpic-2026.jpg"},
-  {"date":"2026-11-20","title":"ZayLune x Toca Rouge · Sala Bikini","city":"Barcelona, Spain","image":"assets/shows/zaylune-toca-rouge-bikini-2026.jpg","tickets":"https://site.fourvenues.com/es/paul-pfeiffer/events/the-white-affair-by-zaylune-x-toca-rouge-20-11-2026-FCZY","hours":"00:00 – 06:00"},
-  {"date":"2026-11-21","title":"The BCN Coffee Rave Festival Edition · Sea Sea Club","city":"Barcelona, Spain","image":"assets/shows/bcn-coffee-rave-festival-2026.jpg","time":"Daytime","tickets":"https://luma.com/k4k8goh5","hours":"11:00 – 17:00"},
-  {"date":"2026-11-21","title":"The Players Club · Bastian Beach","city":"Barcelona, Spain","hours":"21:00 – Late","image":"assets/shows/players-club-bastian-beach-2026.jpg","ticketsBy":"One For One","tickets":"https://oneforoneapp.com/events/gDpVJg"},
-  {"date":"2026-11-27","title":"The Players Club · Barcelona Pool House","city":"Barcelona, Spain","phone":true,"note":"Private members' night. Very limited guest spots: every request is reviewed and reconfirmed by phone.","image":"assets/shows/players-club-pool-house-2026.jpg","hours":"22:00 – 02:00"},
+  {"date":"2026-11-20","title":"ZayLune x Toca Rouge · Sala Bikini","city":"Barcelona, Spain","image":"assets/shows/zaylune-toca-rouge-bikini-2026.jpg","tickets":"https://site.fourvenues.com/es/paul-pfeiffer/events/the-white-affair-by-zaylune-x-toca-rouge-20-11-2026-FCZY","hours":"12 AM – 6 AM"},
+  {"date":"2026-11-21","title":"The BCN Coffee Rave Festival Edition · Sea Sea Club","city":"Barcelona, Spain","image":"assets/shows/bcn-coffee-rave-festival-2026.jpg","time":"Daytime","tickets":"https://luma.com/k4k8goh5","hours":"11 AM – 5 PM"},
+  {"date":"2026-11-21","title":"The Players Club · Bastian Beach","city":"Barcelona, Spain","hours":"9 PM – Late","image":"assets/shows/players-club-bastian-beach-2026.jpg","ticketsBy":"One For One","tickets":"https://oneforoneapp.com/events/gDpVJg"},
+  {"date":"2026-11-27","title":"The Players Club · Barcelona Pool House","city":"Barcelona, Spain","phone":true,"note":"Private members' night. Very limited guest spots: every request is reviewed and reconfirmed by phone.","image":"assets/shows/players-club-pool-house-2026.jpg","hours":"10 PM – 2 AM"},
   {"date":"2026-11-28","title":"Akiro","venue":"Japanese Restaurant","city":"Barcelona, Spain"},
   {"date":"2026-12-04","title":"TBA · Sala Bikini","city":"Barcelona, Spain"},
   {"date":"2026-12-18","title":"TBA","city":"Barcelona, Spain"},
-  {"date":"2026-12-19","title":"Moda · TBA","city":"Barcelona, Spain","hours":"17:00 – Late"},
-  {"date":"2026-12-31","title":"The Players Club · New Year's Eve · Mr Porter, Hotel Sir Victor","city":"Barcelona, Spain","hours":"23:45 – 06:00","image":"assets/shows/players-club-nye-mr-porter-2026.jpg","ticketsBy":"One For One"},
+  {"date":"2026-12-19","title":"Moda · TBA","city":"Barcelona, Spain","hours":"5 PM – Late"},
+  {"date":"2026-12-31","title":"The Players Club · New Year's Eve · Mr Porter, Hotel Sir Victor","city":"Barcelona, Spain","hours":"11:45 PM – 6 AM","image":"assets/shows/players-club-nye-mr-porter-2026.jpg","ticketsBy":"One For One"},
   {"date":"2027-01-08","title":"TBA · SLS Dubai","venue":"SLS","city":"Dubai, UAE"},
   {"date":"2027-01-16","title":"TBA · Four Seasons Resort","venue":"Four Seasons Resort","city":"Dubai, UAE","hours":"TBA"}
 ]/*SHOWS-END*/;
