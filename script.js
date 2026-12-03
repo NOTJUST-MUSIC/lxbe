@@ -141,6 +141,7 @@ const shows=/*SHOWS-START*/[
   {"date":"2026-11-28","title":"Akiro","venue":"Japanese Restaurant","city":"Barcelona, Spain"},
   {"date":"2026-12-04","title":"TBA · Sala Bikini","city":"Barcelona, Spain"},
   {"date":"2026-12-18","title":"TBA","city":"Barcelona, Spain"},
+  {"date":"2026-12-19","title":"Moda · TBA","city":"Barcelona, Spain","hours":"17:00 – Late"},
   {"date":"2026-12-31","title":"The Players Club · New Year's Eve · Mr Porter, Hotel Sir Victor","city":"Barcelona, Spain","hours":"23:45 – 06:00","image":"assets/shows/players-club-nye-mr-porter-2026.jpg","ticketsBy":"One For One"},
   {"date":"2027-01-08","title":"TBA · SLS Dubai","venue":"SLS","city":"Dubai, UAE"},
   {"date":"2027-01-16","title":"TBA · Four Seasons Resort","venue":"Four Seasons Resort","city":"Dubai, UAE","hours":"TBA"}
