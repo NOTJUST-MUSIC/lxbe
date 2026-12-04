@@ -140,7 +140,7 @@ const shows=/*SHOWS-START*/[
   {"date":"2026-11-27","title":"The Players Club · Barcelona Pool House","city":"Barcelona, Spain","phone":true,"note":"Private members' night. Very limited guest spots: every request is reviewed and reconfirmed by phone.","image":"assets/shows/players-club-pool-house-2026.jpg","hours":"10 PM – 2 AM"},
   {"date":"2026-11-28","title":"Akiro","venue":"Japanese Restaurant","city":"Barcelona, Spain"},
   {"date":"2026-12-04","title":"NOTJUST · Sala Bikini","city":"Barcelona, Spain","hours":"2 AM – 6 AM","image":"assets/shows/sala-bikini-dec-2026.jpg"},
-  {"date":"2026-12-18","title":"Siroko","city":"Barcelona, Spain"},
+  {"date":"2026-12-18","title":"Siroko · Mr. Porter","city":"Barcelona, Spain"},
   {"date":"2026-12-19","title":"Bus de Moda","city":"Barcelona, Spain","hours":"5 PM – Late"},
   {"date":"2026-12-31","title":"The Players Club · New Year's Eve · Mr Porter, Hotel Sir Victor","city":"Barcelona, Spain","hours":"11:45 PM – 6 AM","image":"assets/shows/players-club-nye-mr-porter-2026.jpg","ticketsBy":"One For One"},
   {"date":"2027-01-08","title":"TBA · SLS Dubai","venue":"SLS","city":"Dubai, UAE"},
