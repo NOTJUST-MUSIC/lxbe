@@ -189,8 +189,8 @@ function renderShows(){
     place=s=>s.venue||s.title.split(' · ').slice(1).join(' · '),
     venue=s=>[place(s),city(s)!=='Barcelona'&&city(s)].filter(Boolean).join(' · ');
   /* Compact date for the narrow phone cards: "30 OCT", "14–15 NOV". */
-  const whenShort=s=>!s.end?part(s.date,{day:'2-digit',month:'short'})
-    :`${part(s.date,{day:'2-digit'})}–${part(s.end,{day:'2-digit',month:'short'})}`;
+  const whenShort=s=>(s.time?w=>w+' · '+s.time:w=>w)(!s.end?part(s.date,{day:'2-digit',month:'short'})
+    :`${part(s.date,{day:'2-digit'})}–${part(s.end,{day:'2-digit',month:'short'})}`);
   /* Branded stand-in until the real flyer arrives: "Artist · Venue" becomes
      the headline "Artist" with the venue underneath. */
   const poster=s=>{const name=s.title.split(' · ')[0];
@@ -201,7 +201,7 @@ function renderShows(){
        show is not shown here: it only goes in the "list full" email to guests who were declined. */
     const gl=s.guestlist,tag=gl?'a':'article',link=gl?` href="list/"`:'',cta=gl?'Guest list ✦':'';
     return `<${tag} class="show"${link}${clone?' aria-hidden="true" tabindex="-1"':''}><figure>${s.image?`<img src="${s.image}" alt="${clone?'':`${s.title} — ${s.city}`}" loading="lazy">`:poster(s)}</figure>`+
-      `<p class="show-date"><span><span class="date-full">${when(s)}</span><span class="date-short">${whenShort(s)}</span></span>${cta?`<span class="show-tix">${cta}</span>`:''}</p><h3>${s.title.replace(/ · ([^·]+)$/,(m,v)=>v.length>22?m:' · <span class="nowrap">'+v+'</span>')}</h3><p class="show-city">${s.city}</p>`+
+      `<p class="show-date"><span><span class="date-full">${when(s)}</span><span class="date-short">${whenShort(s)}</span></span>${cta?`<span class="show-tix">${cta}</span>`:''}</p><h3>${s.title.replace(/ · ([^·]+)$/,(m,v)=>v.length>22?m:' · <span class="nowrap">'+v+'</span>')}</h3><p class="show-city">${s.city}${s.hours&&s.hours!=='TBA'?' · '+s.hours:''}</p>`+
       /* Phones show the name and the venue on separate lines instead of the h3. */
       `<p class="show-name" aria-hidden="true">${name(s)}</p><p class="show-venue" aria-hidden="true">${venue(s)}</p></${tag}>`;
   };
